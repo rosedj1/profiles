@@ -68,7 +68,7 @@ alias gb='git branch'
 
 # ── Misc ──────────────────────────────────────────────────────────────────────
 alias c='clear'
-alias h='history 25'
+alias h='history 30'
 alias ports='lsof -iTCP -sTCP:LISTEN -n -P'   # show open listening ports
 alias myip='curl -s ifconfig.me && echo'
 
